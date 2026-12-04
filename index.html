@@ -4,57 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emby Matthews - Official Website</title>
+    <meta name="description" content="Emby Matthews. New music, videos and the World Wide Stranger CD.">
+    <meta property="og:title" content="Emby Matthews">
+    <meta property="og:description" content="New music, videos and the World Wide Stranger CD.">
+    <meta property="og:image" content="https://embymatthews.com/RESOURCES/web/seraphim.jpg">
+    <meta property="og:url" content="https://embymatthews.com/">
+    <meta name="theme-color" content="#f4efe6">
+    <link rel="icon" href="RESOURCES/web/seraphim.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
-    <style>
-        .yt-facade {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            cursor: pointer;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background-color: #000;
-        }
-        .yt-facade img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.8;
-            transition: opacity 0.3s;
-        }
-        .yt-facade:hover img {
-            opacity: 1;
-        }
-        .play-btn {
-            position: absolute;
-            width: 60px;
-            height: 40px;
-            background-color: red;
-            border-radius: 10px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 10;
-        }
-        .play-btn::after {
-            content: '';
-            display: block;
-            width: 0;
-            height: 0;
-            border-left: 15px solid white;
-            border-top: 10px solid transparent;
-            border-bottom: 10px solid transparent;
-        }
-        /* Ensure iframe fills the box when loaded */
-        #video-container iframe {
-            width: 100%;
-            height: 100%;
-        }
-    </style>
-
+    <!-- Meta Pixel -->
     <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -64,189 +27,233 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    
-    // --- INSERT PIXEL ID HERE ---
-    fbq('init', '527796238548717'); 
+    fbq('init', '527796238548717');
     fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"
-    /></noscript>
-    </head>
+    <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=527796238548717&ev=PageView&noscript=1"></noscript>
+</head>
 <body>
 
-    <audio autoplay loop hidden><source src="RESOURCES/embymatthews_heatitup.mp3" type="audio/mp3"></audio>
+<div class="desktop">
+
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+        <h1 class="hero-logo">
+            <img src="RESOURCES/web/logo.png" alt="Emby Matthews" width="1200" height="250">
+        </h1>
+        <p class="ticker"><span>&#9733; NEW SINGLE &ldquo;SERAPHIM&rdquo; OUT NOW &#9733; WORLD WIDE STRANGER ON CD &#9733;</span><span aria-hidden="true">&#9733; NEW SINGLE &ldquo;SERAPHIM&rdquo; OUT NOW &#9733; WORLD WIDE STRANGER ON CD &#9733;</span></p>
+    </header>
 
     <main>
-        <section id="hero">
-            <img src="RESOURCES/EMBY MATTHEWS LOGO.png" alt="Emby Matthews Logo" class="hero-logo">
+
+        <!-- ===== NOW PLAYING ===== -->
+        <section class="win win-feature" id="listen" aria-labelledby="np-title">
+            <div class="title-bar">
+                <span class="title-text" id="np-title"><img src="RESOURCES/web/seraphim.jpg" alt="" class="tb-icon">Now Playing - seraphim.mp3</span>
+                <span class="title-buttons" aria-hidden="true"><i>_</i><i>&#9633;</i><i>&times;</i></span>
+            </div>
+            <div class="win-body feature">
+                <a class="cover" href="https://too.fm/oyxkjwq" target="_blank" rel="noopener"
+                   onclick="track('ViewContent', {content_name: 'Album_SmartLink', content_category: 'Music'})">
+                    <img src="RESOURCES/web/seraphim.jpg" alt="Seraphim cover art" width="900" height="900">
+                </a>
+                <div class="feature-info">
+                    <p class="label">NEW SINGLE</p>
+                    <h2 class="display">Seraphim</h2>
+                    <p class="artist">Emby Matthews</p>
+
+                    <div class="player" aria-hidden="true">
+                        <div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="progress"><span></span></div>
+                    </div>
+
+                    <a class="btn btn-primary" href="https://too.fm/oyxkjwq" target="_blank" rel="noopener"
+                       onclick="track('ViewContent', {content_name: 'Album_SmartLink', content_category: 'Music'})">&#9654;&nbsp; Listen now</a>
+
+                    <div class="stream-row">
+                        <a class="btn" href="https://open.spotify.com/artist/7B1iWa7NEPeD7YlaxpJRNC" target="_blank" rel="noopener"
+                           onclick="track('ViewContent', {content_name: 'Spotify_Profile', content_category: 'Social'})">
+                            <img src="RESOURCES/spotify_logo.png" alt="">Spotify</a>
+                        <a class="btn" href="https://music.apple.com/us/artist/emby-matthews/1546039557" target="_blank" rel="noopener"
+                           onclick="track('ViewContent', {content_name: 'AppleMusic_Profile', content_category: 'Social'})">
+                            <img src="RESOURCES/apple_music_logo.png" alt="">Apple Music</a>
+                        <a class="btn" href="https://emby.bandcamp.com/music" target="_blank" rel="noopener"
+                           onclick="track('ViewContent', {content_name: 'Bandcamp_Profile', content_category: 'Social'})">
+                            <img src="RESOURCES/bandcamp_logo.png" alt="">Bandcamp</a>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="music">
-            
-            <div class="carousel-wrapper">
-                <div class="swiper">
-                    <div class="swiper-wrapper">
-                        
-                        <div class="swiper-slide">
-                            <div class="y2k-window">
-                                <div class="title-bar"><span class="title-text">Now Playing - embymatthews_heatitup.mp3</span><div class="title-buttons"><span>_</span><span>☐</span><span class="close-btn">X</span></div></div>
-                                <div class="window-content">
-                                    <a href="https://too.fm/oyxkjwq" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'Album_SmartLink', content_category: 'Music'});">
-                                        <img src="RESOURCES/seraphim.jpg" alt="World Wide Stranger Album Cover">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="swiper-slide">
-                            <div class="y2k-window">
-                                <div class="title-bar"><span class="title-text">YouTube - EMBYMATTHEWS</span><div class="title-buttons"><span>_</span><span>☐</span><span class="close-btn">X</span></div></div>
-                                <div class="window-content" id="video-container">
-                                    <div id="yt-placeholder" class="yt-facade">
-                                        <div class="play-btn"></div>
-                                        <img id="yt-thumb-img" src="" alt="Loading Video...">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="swiper-slide">
-                            <div class="y2k-window">
-                                <div class="title-bar"><span class="title-text">Merch.exe - Official Store</span><div class="title-buttons"><span>_</span><span>☐</span><span class="close-btn">X</span></div></div>
-                                <div class="window-content">
-                                    <a href="https://bigthingsitw.com/products/emby-matthews-world-wide-stranger-cd?variant=43822236401734" target="_blank" onclick="fbq('track', 'InitiateCheckout', {content_name: 'World Wide Stranger CD', content_category: 'Merch'});">
-                                        <img src="RESOURCES/merch_placeholder.webp" alt="Official Merch">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="swiper-slide">
-                            <div class="y2k-window">
-                                <div class="title-bar"><span class="title-text">Press.doc - Featured Article</span><div class="title-buttons"><span>_</span><span>☐</span><span class="close-btn">X</span></div></div>
-                                <div class="window-content">
-                                    <a href="#" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'Featured_Article', content_category: 'Press'});">
-                                        <img src="RESOURCES/article-placeholder.png" alt="Featured Article">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                    <div class="swiper-pagination"></div>
+        <!-- ===== VIDEO + MERCH ===== -->
+        <div class="split">
+            <section class="win" id="video" aria-labelledby="yt-title">
+                <div class="title-bar">
+                    <span class="title-text" id="yt-title"><img src="RESOURCES/youtube_logo.png" alt="" class="tb-icon">YouTube - EMBYMATTHEWS</span>
+                    <span class="title-buttons" aria-hidden="true"><i>_</i><i>&#9633;</i><i>&times;</i></span>
                 </div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
+                <div class="win-body video-body">
+                    <button class="yt-facade" id="yt-facade" type="button" aria-label="Play Emby Matthews videos">
+                        <img src="RESOURCES/web/world-wide-stranger.jpg" alt="" loading="lazy">
+                        <span class="yt-play"></span>
+                        <span class="yt-caption">Watch the latest videos</span>
+                    </button>
+                </div>
+                <div class="status-bar">
+                    <span>Playlist loaded</span>
+                    <a href="https://www.youtube.com/@EMBYMATTHEWS" target="_blank" rel="noopener"
+                       onclick="track('ViewContent', {content_name: 'YouTube_Channel', content_category: 'Social'})">Open channel &rarr;</a>
+                </div>
+            </section>
+
+            <section class="win" id="merch" aria-labelledby="merch-title">
+                <div class="title-bar">
+                    <span class="title-text" id="merch-title"><img src="RESOURCES/ITEMFORSALE.png" alt="" class="tb-icon">Merch.exe - Official Store</span>
+                    <span class="title-buttons" aria-hidden="true"><i>_</i><i>&#9633;</i><i>&times;</i></span>
+                </div>
+                <div class="win-body merch-body">
+                    <a class="merch-img" href="https://bigthingsitw.com/products/emby-matthews-world-wide-stranger-cd?variant=43822236401734" target="_blank" rel="noopener"
+                       onclick="track('InitiateCheckout', {content_name: 'World Wide Stranger CD', content_category: 'Merch'})">
+                        <img src="RESOURCES/web/merch-cd.jpg" alt="World Wide Stranger CD" loading="lazy" width="790" height="790">
+                        <span class="sticker">ONLY<br>$15</span>
+                    </a>
+                    <div class="merch-info">
+                        <h2 class="display small">World Wide Stranger</h2>
+                        <p class="muted">Physical CD</p>
+                        <a class="btn btn-primary" href="https://bigthingsitw.com/products/emby-matthews-world-wide-stranger-cd?variant=43822236401734" target="_blank" rel="noopener"
+                           onclick="track('InitiateCheckout', {content_name: 'World Wide Stranger CD', content_category: 'Merch'})">Buy the CD &middot; $15</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ===== DISCOGRAPHY ===== -->
+        <section class="win" id="music" aria-labelledby="disc-title">
+            <div class="title-bar">
+                <span class="title-text" id="disc-title"><span class="folder" aria-hidden="true"></span>C:\EMBY\MUSIC</span>
+                <span class="title-buttons" aria-hidden="true"><i>_</i><i>&#9633;</i><i>&times;</i></span>
+            </div>
+            <div class="menu-bar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+            <div class="win-body disc-grid">
+                <a class="disc" href="https://too.fm/oyxkjwq" target="_blank" rel="noopener"
+                   onclick="track('ViewContent', {content_name: 'Album_SmartLink', content_category: 'Music'})">
+                    <img src="RESOURCES/web/seraphim.jpg" alt="" loading="lazy" width="900" height="900">
+                    <span>seraphim.mp3</span>
+                </a>
+                <a class="disc" href="https://emby.bandcamp.com/music" target="_blank" rel="noopener"
+                   onclick="track('ViewContent', {content_name: 'Bandcamp_WWS', content_category: 'Music'})">
+                    <img src="RESOURCES/web/world-wide-stranger.jpg" alt="" loading="lazy" width="900" height="900">
+                    <span>world_wide_stranger</span>
+                </a>
+                <a class="disc" href="https://emby.bandcamp.com/music" target="_blank" rel="noopener"
+                   onclick="track('ViewContent', {content_name: 'Bandcamp_Doubletalk', content_category: 'Music'})">
+                    <img src="RESOURCES/web/doubletalk.jpg" alt="" loading="lazy" width="900" height="900">
+                    <span>doubletalk.mp3</span>
+                </a>
+                <a class="disc" href="https://emby.bandcamp.com/music" target="_blank" rel="noopener"
+                   onclick="track('ViewContent', {content_name: 'Bandcamp_Lolcows', content_category: 'Music'})">
+                    <img src="RESOURCES/web/lolcows.jpg" alt="" loading="lazy" width="900" height="900">
+                    <span>we_are_all_gods_lil_lolcows</span>
+                </a>
+            </div>
+            <div class="status-bar"><span>4 object(s)</span><span>Stream everywhere</span></div>
+        </section>
+
+        <!-- ===== PHOTO ===== -->
+        <section class="win win-photo" aria-label="Photo">
+            <div class="title-bar">
+                <span class="title-text"><span class="folder" aria-hidden="true"></span>emby_press.jpg</span>
+                <span class="title-buttons" aria-hidden="true"><i>_</i><i>&#9633;</i><i>&times;</i></span>
+            </div>
+            <div class="win-body photo-body">
+                <img src="RESOURCES/web/press.jpg" alt="Emby Matthews" loading="lazy" width="676" height="676">
+                <div class="photo-text">
+                    <p class="big-type">Stay<br>connected.</p>
+                    <div class="social-list">
+                        <a href="https://www.instagram.com/embymatthews" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'Instagram_Profile', content_category: 'Social'})"><img src="RESOURCES/instagram_logo.png" alt="">Instagram</a>
+                        <a href="https://www.tiktok.com/@embymatthews" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'TikTok_Profile', content_category: 'Social'})"><img src="RESOURCES/tiktok_logo_with_lozenge.png" alt="">TikTok</a>
+                        <a href="https://www.youtube.com/@EMBYMATTHEWS" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'YouTube_Channel', content_category: 'Social'})"><img src="RESOURCES/youtube_logo.png" alt="">YouTube</a>
+                        <a href="https://x.com/embymatthews" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'X_Profile', content_category: 'Social'})"><img src="RESOURCES/x_logo.png" alt="">X</a>
+                    </div>
+                </div>
             </div>
         </section>
 
     </main>
-    <div id="mini-popup" class="y2k-window">
-        <div class="title-bar">
-            <span class="title-text">buy_it.exe</span>
-            <div class="title-buttons">
-                <span class="close-btn" onclick="document.getElementById('mini-popup').style.display='none'">X</span>
-            </div>
-        </div>
-        
-        <div class="window-content mini-inner">
-            <a href="https://bigthingsitw.com/products/emby-matthews-world-wide-stranger-cd?variant=43822236401734" 
-               target="_blank">
-                <img src="RESOURCES/merch_placeholder.webp" alt="CD">
-                <div class="mini-btn">BUY $15</div>
-            </a>
-        </div>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Emby Matthews. All rights reserved.</p>
+    </footer>
+</div>
+
+<!-- ===== POPUP ===== -->
+<aside id="mini-popup" class="win popup" aria-label="Buy the CD" hidden>
+    <div class="title-bar">
+        <span class="title-text">buy_it.exe</span>
+        <span class="title-buttons"><button type="button" class="close-btn" aria-label="Close" id="popup-close">&times;</button></span>
     </div>
-    <footer><p>© 2025 Emby Matthews. All Rights Reserved.</p></footer>
-    
-    <div class="y2k-taskbar">
-        <a href="https://open.spotify.com/artist/7B1iWa7NEPeD7YlaxpJRNC?si=qcNSVJW1R66Tdtng2nfYww" class="taskbar-slot" title="Spotify" onclick="fbq('track', 'ViewContent', {content_name: 'Spotify_Profile', content_category: 'Social'});"> 
-            <img src="RESOURCES/spotify_logo.png" alt="Spotify">
-        </a>
-        <a href="https://music.apple.com/us/artist/emby-matthews/1546039557" class="taskbar-slot" title="Apple Music" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'AppleMusic_Profile', content_category: 'Social'});">
-            <img src="RESOURCES/apple_music_logo.png" alt="Apple Music">
-        </a>
-        <a href="https://emby.bandcamp.com/music" class="taskbar-slot" title="Bandcamp" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'Bandcamp_Profile', content_category: 'Social'});">
-            <img src="RESOURCES/bandcamp_logo.png" alt="Bandcamp">
-        </a>
-        <a href="https://www.youtube.com/@EMBYMATTHEWS" class="taskbar-slot" title="YouTube" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'YouTube_Channel', content_category: 'Social'});">
-            <img src="RESOURCES/youtube_logo.png" alt="YouTube">
-        </a>
-        <a href="https://www.instagram.com/embymatthews" class="taskbar-slot" title="Instagram" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'Instagram_Profile', content_category: 'Social'});">
-            <img src="RESOURCES/instagram_logo.png" alt="Instagram">
-        </a>
-        <a href="https://www.tiktok.com/@embymatthews" class="taskbar-slot" title="TikTok" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'TikTok_Profile', content_category: 'Social'});">
-            <img src="RESOURCES/tiktok_logo_with_lozenge.png" alt="TikTok">
-        </a>
-        <a href="https://x.com/embymatthews" class="taskbar-slot" title="X" target="_blank" onclick="fbq('track', 'ViewContent', {content_name: 'X_Profile', content_category: 'Social'});">
-            <img src="RESOURCES/x_logo.png" alt="X">
+    <div class="win-body popup-body">
+        <a href="https://bigthingsitw.com/products/emby-matthews-world-wide-stranger-cd?variant=43822236401734" target="_blank" rel="noopener"
+           onclick="track('InitiateCheckout', {content_name: 'World Wide Stranger CD', content_category: 'Merch'})">
+            <img src="RESOURCES/web/merch-cd.jpg" alt="World Wide Stranger CD" width="790" height="790">
+            <span class="popup-text">World Wide Stranger on CD</span>
+            <span class="btn btn-primary">BUY $15</span>
         </a>
     </div>
-    
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</aside>
 
-    <script>
-        // Swiper initialization
-        const swiper = new Swiper('.swiper', {
-            direction: 'horizontal',
-            loop: true,
-            autoplay: {
-                delay: 4000,
-                disableOnInteraction: false,
-            },
-            pagination: {
-                el: '.swiper-pagination',
-                clickable: true,
-            },
-            navigation: {
-                nextEl: '.swiper-button-next',
-                prevEl: '.swiper-button-prev', 
-            }
-        }); 
+<!-- ===== TASKBAR ===== -->
+<nav class="taskbar" aria-label="Emby Matthews links">
+    <a class="start-btn" href="#listen"><img src="RESOURCES/web/seraphim.jpg" alt="">EMBY</a>
+    <span class="tb-divider" aria-hidden="true"></span>
+    <div class="tray-links">
+        <a href="https://open.spotify.com/artist/7B1iWa7NEPeD7YlaxpJRNC" class="taskbar-slot" title="Spotify" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'Spotify_Profile', content_category: 'Social'})"><img src="RESOURCES/spotify_logo.png" alt="Spotify"></a>
+        <a href="https://music.apple.com/us/artist/emby-matthews/1546039557" class="taskbar-slot" title="Apple Music" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'AppleMusic_Profile', content_category: 'Social'})"><img src="RESOURCES/apple_music_logo.png" alt="Apple Music"></a>
+        <a href="https://emby.bandcamp.com/music" class="taskbar-slot" title="Bandcamp" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'Bandcamp_Profile', content_category: 'Social'})"><img src="RESOURCES/bandcamp_logo.png" alt="Bandcamp"></a>
+        <a href="https://www.youtube.com/@EMBYMATTHEWS" class="taskbar-slot" title="YouTube" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'YouTube_Channel', content_category: 'Social'})"><img src="RESOURCES/youtube_logo.png" alt="YouTube"></a>
+        <a href="https://www.instagram.com/embymatthews" class="taskbar-slot" title="Instagram" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'Instagram_Profile', content_category: 'Social'})"><img src="RESOURCES/instagram_logo.png" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/@embymatthews" class="taskbar-slot" title="TikTok" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'TikTok_Profile', content_category: 'Social'})"><img src="RESOURCES/tiktok_logo_with_lozenge.png" alt="TikTok"></a>
+        <a href="https://x.com/embymatthews" class="taskbar-slot" title="X" target="_blank" rel="noopener" onclick="track('ViewContent', {content_name: 'X_Profile', content_category: 'Social'})"><img src="RESOURCES/x_logo.png" alt="X"></a>
+    </div>
+    <span class="clock" id="clock" aria-hidden="true">12:00 PM</span>
+</nav>
 
-        // --- UPDATED YOUTUBE LOGIC (FETCH + TRACKING) ---
-        const YOUTUBE_API_KEY = '[885239369143]'; // Ensure brackets are removed if not part of key
-        const PLAYLIST_ID = '[PLmJgCM7ogGzHHGYc0iKQTqMn9bJFYobdJ]'; 
+<script>
+    // Meta Pixel helper: never breaks a click if the pixel is blocked
+    function track(event, params) {
+        if (typeof fbq === 'function') fbq('track', event, params);
+    }
 
-        const apiUrl = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${PLAYLIST_ID}&key=${YOUTUBE_API_KEY}&maxResults=1`;
+    // YouTube: load the playlist player only when clicked (fast page, pixel event on play)
+    const PLAYLIST_ID = 'PLmJgCM7ogGzHHGYc0iKQTqMn9bJFYobdJ';
+    document.getElementById('yt-facade').addEventListener('click', function () {
+        track('ViewContent', { content_name: 'YouTube_Video_Play', content_category: 'Video' });
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + PLAYLIST_ID + '&autoplay=1';
+        iframe.title = 'Emby Matthews on YouTube';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        this.replaceWith(iframe);
+    });
 
-        fetch(apiUrl) 
-            .then(response => response.json())
-            .then(data => { 
-                if (data.items && data.items.length > 0) {
-                    const snippet = data.items[0].snippet;
-                    const videoId = snippet.resourceId.videoId;
-                    
-                    // Get the best available thumbnail
-                    const thumbnailUrl = snippet.thumbnails.maxres ? snippet.thumbnails.maxres.url : 
-                                       (snippet.thumbnails.standard ? snippet.thumbnails.standard.url : snippet.thumbnails.high.url);
+    // Taskbar clock
+    function tick() {
+        document.getElementById('clock').textContent =
+            new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    }
+    tick(); setInterval(tick, 15000);
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-                    // Set the thumbnail image
-                    const thumbImg = document.getElementById('yt-thumb-img');
-                    thumbImg.src = thumbnailUrl;
-
-                    // Add Click Event to the Placeholder
-                    const placeholder = document.getElementById('yt-placeholder');
-                    placeholder.onclick = function() {
-                        
-                        // 1. FIRE PIXEL EVENT
-                        if(typeof fbq === 'function') {
-                            fbq('track', 'ViewContent', {
-                                content_name: 'YouTube_Video_Play',
-                                content_id: videoId,
-                                content_category: 'Video'
-                            });
-                            console.log('Pixel Fired: YouTube Video Play');
-                        }
-
-                        // 2. REPLACE WITH IFRAME (Autoplay On)
-                        const container = document.getElementById('video-container');
-                        container.innerHTML = `<iframe src="https://www.youtube.com/embed/${videoId}?autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-                    };
-                }
-            })
-            .catch(error => console.error('Error fetching YouTube video:', error));
-    </script>
+    // buy_it.exe popup: shows after a few seconds, stays closed once dismissed
+    const popup = document.getElementById('mini-popup');
+    if (!sessionStorage.getItem('popupClosed')) {
+        setTimeout(() => { popup.hidden = false; }, 4000);
+    }
+    document.getElementById('popup-close').addEventListener('click', () => {
+        popup.hidden = true;
+        sessionStorage.setItem('popupClosed', '1');
+    });
+</script>
 </body>
 </html>
