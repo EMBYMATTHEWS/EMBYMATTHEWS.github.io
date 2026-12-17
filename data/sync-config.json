@@ -1,0 +1,12 @@
+{
+  "_help": "Settings for scripts/sync_catalog.py. 'hide' lists Apple Music album ids to leave off the site. 'links' maps an Apple Music album id to the link the site should use instead of the album.link page. 'titles' maps an id to a title to show instead of Apple's.",
+  "apple_artist_id": "1546039557",
+  "store_url": "https://bigthingsitw.com",
+  "merch_match": "emby matthews",
+  "hide": [],
+  "links": {
+    "1871257212": "https://too.fm/oyxkjwq"
+  },
+  "titles": {},
+  "discography_visible": 12
+}

@@ -299,3 +299,11 @@ footer { text-align: center; padding: 40px 0 24px; font-size: 13px; color: #555;
     .ticker span + span { display: none; }
     html { scroll-behavior: auto; }
 }
+
+/* ---------- AUTO-SYNC EXTRAS (more merch, older releases) ---------- */
+.merch-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 0 16px 16px; }
+.merch-more a { position: relative; display: block; border: 2px solid #000; text-decoration: none; color: #000; }
+.merch-more img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.merch-more span { position: absolute; left: 4px; bottom: 4px; background: var(--lime); border: 1px solid #000; padding: 0 4px; font-size: 12px; font-weight: bold; }
+.disc-more summary { cursor: pointer; padding: 10px 22px; font-family: var(--pixel); font-size: 20px; }
+.disc-more summary:hover { background: var(--navy); color: #fff; }
