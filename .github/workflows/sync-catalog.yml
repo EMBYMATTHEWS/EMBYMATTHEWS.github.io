@@ -6,8 +6,6 @@ on:
   schedule:
     - cron: "17 */3 * * *"   # every 3 hours
   workflow_dispatch:          # "Run workflow" button in the Actions tab
-  push:
-    branches: [auto-sync-music-merch]   # first sync on the PR branch; removed before merge
 
 permissions:
   contents: write
